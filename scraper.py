@@ -3,7 +3,14 @@ import os
 from datetime import datetime
 import requests
 
-OVERPASS_URL = "https://overpass-api.de/api/interpreter"
+OVERPASS_URLS = [
+    "https://overpass-api.de/api/interpreter",
+    "https://overpass.kumi.systems/api/interpreter",
+]
+
+HEADERS = {
+    "User-Agent": "MenuRadariMVP/1.0 (https://github.com/Tigrisus/menu-radari-mvp)"
+}
 
 # Diyarbakır için örnek sorgu (dilediğin şehri yazabilirsin)
 QUERY = """
@@ -17,9 +24,27 @@ out center tags 200;
 """
 
 def restoranlari_getir():
-    response = requests.get(OVERPASS_URL, params={"data": QUERY}, timeout=30)
-    response.raise_for_status()
-    data = response.json()
+    data = None
+    son_hata = None
+
+    for url in OVERPASS_URLS:
+        try:
+            response = requests.post(
+                url,
+                data={"data": QUERY},
+                headers=HEADERS,
+                timeout=45,
+            )
+            response.raise_for_status()
+            data = response.json()
+            print(f"Veri başarıyla alındı: {url}")
+            break
+        except Exception as e:
+            son_hata = e
+            print(f"{url} başarısız oldu, sıradaki deneniyor: {e}")
+
+    if data is None:
+        raise RuntimeError(f"Hiçbir Overpass sunucusundan yanıt alınamadı: {son_hata}")
 
     restoranlar = []
     for el in data.get("elements", []):
@@ -40,7 +65,7 @@ def restoranlari_getir():
             "telefon": tags.get("phone", ""),
             "konum": {"lat": lat, "lon": lon},
             "guncelleme": datetime.now().strftime("%Y-%m-%d %H:%M"),
-            "menu": []  # Bir sonraki adımda AI ajanı buraya fiyatları dolduracak
+            "menu": []
         })
 
     os.makedirs("data", exist_ok=True)
