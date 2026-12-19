@@ -1,0 +1,34 @@
+name: Günlük Menü Radarı Taraması
+
+on:
+  schedule:
+    - cron: '0 6 * * *' # Her gün 06:00 UTC (09:00 TR)
+  workflow_dispatch:     # İstediğin an elle çalıştırmak için buton ekler
+
+permissions:
+  contents: write
+
+jobs:
+  tara:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repoyu indir
+        uses: actions/checkout@v4
+
+      - name: Python kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Kütüphaneleri yükle
+        run: pip install -r requirements.txt
+
+      - name: Keşif kodunu çalıştır
+        run: python scraper.py
+
+      - name: Değişiklikleri kaydet ve pushla
+        run: |
+          git config --global user.name "MenuRadari Bot"
+          git config --global user.email "bot@github.com"
+          git add data/restoranlar.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Günlük mekan/menü güncellemesi" && git push)
