@@ -37,3 +37,13 @@ jobs:
           git config --global user.email "bot@github.com"
           git add data/restoranlar.json
           git diff --quiet && git diff --staged --quiet || (git commit -m "Günlük mekan ve menü güncellemesi" && git push)
+      - name: Değişiklikleri kaydet ve pushla
+        run: |
+          git config --global user.name "MenuRadari Bot"
+          git config --global user.email "bot@github.com"
+          git add data/restoranlar.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Günlük mekan ve menü güncellemesi"
+            git pull --rebase origin main
+            git push
+          fi
