@@ -1,1 +1,161 @@
-<h1>MenüRadarı Hazırlanıyor</h1>
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MenüRadarı — Canlı Menü & Fiyat Keşfi</title>
+  <meta name="theme-color" content="#ff6b00" />
+  <style>
+    :root {
+      --primary: #ff6b00;
+      --bg: #f8f9fa;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { background: var(--bg); color: var(--text); padding-bottom: 40px; }
+    header {
+      background: var(--card);
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border);
+      position: sticky; top: 0; z-index: 10;
+    }
+    .brand { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+    .brand h1 { font-size: 20px; color: var(--primary); font-weight: 800; }
+    .city-badge { font-size: 13px; background: #fff3e8; color: var(--primary); padding: 4px 10px; border-radius: 999px; font-weight: 600; }
+    .search-box {
+      width: 100%; padding: 12px 14px; border: 1px solid var(--border);
+      border-radius: 12px; font-size: 15px; background: #f3f4f6; outline: none;
+    }
+    .search-box:focus { border-color: var(--primary); background: #fff; }
+    .filters { display: flex; gap: 8px; overflow-x: auto; padding: 12px 20px 4px; }
+    .filter-btn {
+      border: 1px solid var(--border); background: var(--card); color: var(--text);
+      padding: 6px 14px; border-radius: 999px; font-size: 13px; cursor: pointer; white-space: nowrap;
+    }
+    .filter-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .container { max-width: 680px; margin: 0 auto; padding: 12px 16px; }
+    .stats { font-size: 13px; color: var(--muted); margin-bottom: 12px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+      padding: 16px; margin-bottom: 12px; box-shadow: 0 1px 2px rgba(0,0,0,0.03);
+    }
+    .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+    .card h2 { font-size: 17px; margin-bottom: 4px; }
+    .badge {
+      font-size: 11px; background: #ecfdf5; color: #059669; padding: 3px 8px;
+      border-radius: 999px; white-space: nowrap; font-weight: 600;
+    }
+    .meta { font-size: 13px; color: var(--muted); margin-bottom: 10px; }
+    .menu-list { border-top: 1px dashed var(--border); padding-top: 10px; margin-top: 8px; }
+    .menu-item { display: flex; justify-content: space-between; font-size: 14px; padding: 4px 0; }
+    .price { font-weight: 700; color: var(--primary); }
+    .actions { display: flex; gap: 8px; margin-top: 10px; }
+    .btn-link {
+      font-size: 12px; text-decoration: none; color: var(--primary);
+      background: #fff3e8; padding: 6px 10px; border-radius: 8px; font-weight: 600;
+    }
+    .empty { text-align: center; padding: 40px 20px; color: var(--muted); }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="brand">
+      <h1>MenüRadarı</h1>
+      <span class="city-badge">Diyarbakır</span>
+    </div>
+    <input type="text" id="searchInput" class="search-box" placeholder="Restoran veya yemek ara..." />
+  </header>
+
+  <div class="filters">
+    <button class="filter-btn active" data-type="all">Tümü</button>
+    <button class="filter-btn" data-type="restaurant">Restoran</button>
+    <button class="filter-btn" data-type="cafe">Kafe</button>
+    <button class="filter-btn" data-type="fast_food">Fast Food</button>
+  </div>
+
+  <div class="container">
+    <div class="stats" id="stats">Yükleniyor...</div>
+    <div id="list"></div>
+  </div>
+
+  <script>
+    let allPlaces = [];
+    let currentFilter = 'all';
+
+    async function loadData() {
+      try {
+        const res = await fetch('./data/restoranlar.json?t=' + Date.now());
+        allPlaces = await res.json();
+        render();
+      } catch (err) {
+        document.getElementById('list').innerHTML = '<div class="empty">Veri henüz yüklenemedi.</div>';
+      }
+    }
+
+    function render() {
+      const q = document.getElementById('searchInput').value.toLowerCase().trim();
+      const filtered = allPlaces.filter(p => {
+        const matchesType = currentFilter === 'all' || p.tur === currentFilter;
+        const inName = p.ad.toLowerCase().includes(q);
+        const inMenu = (p.menu || []).some(m => m.urun.toLowerCase().includes(q));
+        return matchesType && (inName || inMenu);
+      });
+
+      document.getElementById('stats').textContent = `${filtered.length} mekan listeleniyor`;
+      const container = document.getElementById('list');
+
+      if (filtered.length === 0) {
+        container.innerHTML = '<div class="empty">Aramana uygun mekan bulunamadı.</div>';
+        return;
+      }
+
+      container.innerHTML = filtered.map(p => {
+        const menuHtml = (p.menu && p.menu.length > 0)
+          ? `<div class="menu-list">${p.menu.map(m => `
+              <div class="menu-item">
+                <span>${m.urun}</span>
+                <span class="price">${m.fiyat} TL</span>
+              </div>`).join('')}</div>`
+          : `<div class="meta" style="margin-top:8px;">Menü fiyatları henüz taranmadı.</div>`;
+
+        const mapLink = p.konum?.lat
+          ? `<a class="btn-link" href="https://www.google.com/maps?q=${p.konum.lat},${p.konum.lon}" target="_blank">Haritada Gör</a>`
+          : '';
+        const webLink = p.web_sitesi
+          ? `<a class="btn-link" href="${p.web_sitesi}" target="_blank">Web Sitesi</a>`
+          : '';
+
+        return `
+          <div class="card">
+            <div class="card-top">
+              <div>
+                <h2>${p.ad}</h2>
+                <div class="meta">${p.tur} • Mutfak: ${p.mutfak || 'Belirtilmedi'}</div>
+              </div>
+              <span class="badge">Güncel</span>
+            </div>
+            ${menuHtml}
+            <div class="actions">${mapLink}${webLink}</div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    document.getElementById('searchInput').addEventListener('input', render);
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentFilter = btn.dataset.type;
+        render();
+      });
+    });
+
+    loadData();
+  </script>
+</body>
+</html>
