@@ -2,8 +2,8 @@ name: Günlük Menü Radarı Taraması
 
 on:
   schedule:
-    - cron: '0 6 * * *' # Her gün 06:00 UTC (09:00 TR)
-  workflow_dispatch:     # İstediğin an elle çalıştırmak için buton ekler
+    - cron: '0 6 * * *'
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -23,12 +23,17 @@ jobs:
       - name: Kütüphaneleri yükle
         run: pip install -r requirements.txt
 
-      - name: Keşif kodunu çalıştır
+      - name: Restoran keşif kodunu çalıştır
         run: python scraper.py
+
+      - name: Yapay zeka ile menü fiyatlarını çıkar
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python menu_scraper.py
 
       - name: Değişiklikleri kaydet ve pushla
         run: |
           git config --global user.name "MenuRadari Bot"
           git config --global user.email "bot@github.com"
           git add data/restoranlar.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Günlük mekan/menü güncellemesi" && git push)
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Günlük mekan ve menü güncellemesi" && git push)
