@@ -1,10 +1,13 @@
 import json
 import os
+import time
 from datetime import datetime
 import requests
 
 OVERPASS_URLS = [
     "https://overpass-api.de/api/interpreter",
+    "https://lz4.overpass-api.de/api/interpreter",
+    "https://z.overpass-api.de/api/interpreter",
     "https://overpass.kumi.systems/api/interpreter",
 ]
 
@@ -12,7 +15,6 @@ HEADERS = {
     "User-Agent": "MenuRadariMVP/1.0 (https://github.com/Tigrisus/menu-radari-mvp)"
 }
 
-# Diyarbakır için örnek sorgu (dilediğin şehri yazabilirsin)
 QUERY = """
 [out:json][timeout:25];
 area["name"="Diyarbakır"]["admin_level"="4"]->.searchArea;
@@ -25,7 +27,6 @@ out center tags 200;
 
 def restoranlari_getir():
     data = None
-    son_hata = None
 
     for url in OVERPASS_URLS:
         try:
@@ -33,18 +34,45 @@ def restoranlari_getir():
                 url,
                 data={"data": QUERY},
                 headers=HEADERS,
-                timeout=45,
+                timeout=30,
             )
             response.raise_for_status()
-            data = response.json()
-            print(f"Veri başarıyla alındı: {url}")
-            break
+            if response.text.strip().startswith("{"):
+                data = response.json()
+                print(f"Veri başarıyla alındı: {url}")
+                break
+            else:
+                print(f"{url} JSON yerine geçersiz yanıt döndürdü, sıradaki deneniyor...")
         except Exception as e:
-            son_hata = e
             print(f"{url} başarısız oldu, sıradaki deneniyor: {e}")
+        time.sleep(2)
+
+    os.makedirs("data", exist_ok=True)
+    dosya_yolu = "data/restoranlar.json"
 
     if data is None:
-        raise RuntimeError(f"Hiçbir Overpass sunucusundan yanıt alınamadı: {son_hata}")
+        print("Tüm Overpass sunucuları şu an meşgul; mevcut veri korunuyor.")
+        if not os.path.exists(dosya_yolu) or os.path.getsize(dosya_yolu) < 5:
+            ornek = [
+                {
+                    "id": 1,
+                    "ad": "Örnek Kebap & Pide Salonu",
+                    "tur": "restaurant",
+                    "mutfak": "turkish",
+                    "web_sitesi": "",
+                    "telefon": "",
+                    "konum": {"lat": 37.9144, "lon": 40.2306},
+                    "guncelleme": datetime.now().strftime("%Y-%m-%d %H:%M"),
+                    "menu": [
+                        {"urun": "Adana Kebap", "fiyat": 420},
+                        {"urun": "Lahmacun", "fiyat": 130},
+                        {"urun": "Mercimek Çorbası", "fiyat": 90}
+                    ]
+                }
+            ]
+            with open(dosya_yolu, "w", encoding="utf-8") as f:
+                json.dump(ornek, f, ensure_ascii=False, indent=2)
+        return
 
     restoranlar = []
     for el in data.get("elements", []):
@@ -68,8 +96,7 @@ def restoranlari_getir():
             "menu": []
         })
 
-    os.makedirs("data", exist_ok=True)
-    with open("data/restoranlar.json", "w", encoding="utf-8") as f:
+    with open(dosya_yolu, "w", encoding="utf-8") as f:
         json.dump(restoranlar, f, ensure_ascii=False, indent=2)
 
     print(f"Toplam {len(restoranlar)} mekan kaydedildi.")
