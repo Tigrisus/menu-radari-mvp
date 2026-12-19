@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "id": 1,
+    "ad": "Örnek Kebap & Pide Salonu",
+    "tur": "restaurant",
+    "mutfak": "turkish",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9144,
+      "lon": 40.2306
+    },
+    "guncelleme": "2026-12-19 19:28",
+    "menu": [
+      {
+        "urun": "Adana Kebap",
+        "fiyat": 420
+      },
+      {
+        "urun": "Lahmacun",
+        "fiyat": 130
+      },
+      {
+        "urun": "Mercimek Çorbası",
+        "fiyat": 90
+      }
+    ]
+  }
+]
