@@ -1,29 +1,2466 @@
 [
   {
-    "id": 1,
-    "ad": "Örnek Kebap & Pide Salonu",
+    "id": 2552112983,
+    "ad": "Paçası Esat Usta",
     "tur": "restaurant",
-    "mutfak": "turkish",
-    "web_sitesi": "[https://lezzetrotam.com/diyarbakir/cigerim-ocakbasi/]",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "+90 412 252 11 59",
+    "konum": {
+      "lat": 37.9234703,
+      "lon": 40.1929209
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 3202633587,
+    "ad": "Hat Döner",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
     "telefon": "",
     "konum": {
-      "lat": 37.9144,
-      "lon": 40.2306
+      "lat": 37.9199018,
+      "lon": 40.2201361
     },
-    "guncelleme": "2026-12-19 19:28",
-    "menu": [
-      {
-        "urun": "Adana Kebap",
-        "fiyat": 420
-      },
-      {
-        "urun": "Lahmacun",
-        "fiyat": 130
-      },
-      {
-        "urun": "Mercimek Çorbası",
-        "fiyat": 90
-      }
-    ]
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 3329659928,
+    "ad": "Şeyhmus Künefe",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9164795,
+      "lon": 40.2032549
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 3329680065,
+    "ad": "Özerler Et Lokantası",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9039802,
+      "lon": 40.2125448
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 3541345206,
+    "ad": "Çiftlik Lokantası",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.8441967,
+      "lon": 40.6637507
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 3541353477,
+    "ad": "Şehmus Kadayıf",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9087093,
+      "lon": 40.2100598
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 3617577157,
+    "ad": "Uğrak Baba",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9194395,
+      "lon": 40.2192916
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 3617577163,
+    "ad": "Acıbadem Pastanesi",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9191324,
+      "lon": 40.2201311
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 3619127737,
+    "ad": "Doğu Mutfağı",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9148916,
+      "lon": 40.2340641
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 3619886976,
+    "ad": "Şafak Kahvaltı & Yemek Salonu",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.915353,
+      "lon": 40.2344508
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 3623126122,
+    "ad": "Nasır Usta",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9157681,
+      "lon": 40.2318339
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 3623126123,
+    "ad": "Kaburgacı Selim Amca",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9156078,
+      "lon": 40.2313765
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 3630821383,
+    "ad": "Levent Usta",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9187124,
+      "lon": 40.2319953
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 3631064390,
+    "ad": "Çamlıca",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9184867,
+      "lon": 40.231789
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 3661401134,
+    "ad": "Diyarbakırevi - Kahvaltı & Cafe",
+    "tur": "restaurant",
+    "mutfak": "turkish",
+    "web_sitesi": "",
+    "telefon": "+90 412 228 1343",
+    "konum": {
+      "lat": 37.9109045,
+      "lon": 40.2379054
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 3686827754,
+    "ad": "Levent Usta",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9207153,
+      "lon": 40.2192462
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 3731365490,
+    "ad": "âttor",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "+90 412 257 64 90",
+    "konum": {
+      "lat": 37.9470215,
+      "lon": 40.1813942
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 3743848803,
+    "ad": "Hacıbaba Pastane",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.945704,
+      "lon": 40.2114697
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 3743848804,
+    "ad": "Gözde Lahmacun",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9456286,
+      "lon": 40.21136
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 3744055451,
+    "ad": "Sadık Künefe",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9234793,
+      "lon": 40.21994
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 3744055453,
+    "ad": "İsot Lahmacun",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9235092,
+      "lon": 40.2204149
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 3744065741,
+    "ad": "Gloria Jean's",
+    "tur": "cafe",
+    "mutfak": "coffee_shop",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9209804,
+      "lon": 40.2231443
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 3744065805,
+    "ad": "Kahve Diyarı",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9205412,
+      "lon": 40.2233813
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 3745063829,
+    "ad": "Cigerim Ocakbaşı",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9150302,
+      "lon": 40.2370035
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 3745063857,
+    "ad": "Ciğerci Remzi Usta",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "+90 412 224 6303",
+    "konum": {
+      "lat": 37.9154118,
+      "lon": 40.2369977
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 3745156247,
+    "ad": "Bereket Lahmacun",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9463296,
+      "lon": 40.1769699
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 3745187746,
+    "ad": "Paça",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9483142,
+      "lon": 40.1777401
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 3745187777,
+    "ad": "Domino's",
+    "tur": "fast_food",
+    "mutfak": "pizza",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9483866,
+      "lon": 40.1794541
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 3745187784,
+    "ad": "Petek Pasta & Cafe",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9464246,
+      "lon": 40.1821085
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 3745548632,
+    "ad": "Mehmet Usta",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9403931,
+      "lon": 40.1811248
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 3818673885,
+    "ad": "Onur Ocakbaşı",
+    "tur": "restaurant",
+    "mutfak": "turkish",
+    "web_sitesi": "https://www.onurocakbasi.com/",
+    "telefon": "+90 412 224 1405",
+    "konum": {
+      "lat": 37.9131306,
+      "lon": 40.2375259
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 3832491418,
+    "ad": "İssot",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 38.2678558,
+      "lon": 39.7614781
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 3939506044,
+    "ad": "Tarihi Adana Kazancılar Kebap",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "http://kazancilardiyarbakir.com/kurumsal.aspx",
+    "telefon": "+90 412 257 59 59",
+    "konum": {
+      "lat": 37.9424868,
+      "lon": 40.1829924
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 3939506045,
+    "ad": "Diyar Ciğer Evi",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9424076,
+      "lon": 40.182488
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 3939506581,
+    "ad": "Gönül Kahvesi",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9438601,
+      "lon": 40.1839071
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4059383729,
+    "ad": "Lezzetta Kavurmacısı",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9163817,
+      "lon": 40.2190198
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4062865552,
+    "ad": "Levent Usta",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9539349,
+      "lon": 40.1699114
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4062914993,
+    "ad": "Metropol Kafe",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9556359,
+      "lon": 40.1786996
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4064675980,
+    "ad": "Yusuf Usta",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "+90 412 238 08 34",
+    "konum": {
+      "lat": 37.959089,
+      "lon": 40.1751926
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4064752333,
+    "ad": "Konak Pide",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9379177,
+      "lon": 40.1641648
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4065065244,
+    "ad": "Sebat 2 Lahmacun Ve Kebap Salonu",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9387445,
+      "lon": 40.1716656
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4065193438,
+    "ad": "Künefeci Şeyhmus Alto",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9339995,
+      "lon": 40.1710286
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4065193484,
+    "ad": "Antepli",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9331813,
+      "lon": 40.1639739
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4065195497,
+    "ad": "Tatbak  Ciğercisi",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9333512,
+      "lon": 40.1661516
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4066340325,
+    "ad": "Can Izgara Evi",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9364698,
+      "lon": 40.1625223
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4066582338,
+    "ad": "H.Erdal Saçtava",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9267521,
+      "lon": 40.1574714
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4071141831,
+    "ad": "Hürmet Sofra Salonu",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9251386,
+      "lon": 40.1721006
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4071141833,
+    "ad": "Tabier Lahmacun",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9261327,
+      "lon": 40.1719299
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4071141836,
+    "ad": "Doğan Sofra",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9265111,
+      "lon": 40.1724625
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4107704800,
+    "ad": "Onur OcakBaşı",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9451375,
+      "lon": 40.1824075
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4107723702,
+    "ad": "Hovel Cafe & Restaurant",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9452916,
+      "lon": 40.1822108
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4107723703,
+    "ad": "Mado",
+    "tur": "cafe",
+    "mutfak": "coffee_shop",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9481358,
+      "lon": 40.1783324
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4348280992,
+    "ad": "Otogar Lokanta",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9199107,
+      "lon": 40.1344219
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4352371512,
+    "ad": "Liman Et Lokantası",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9069414,
+      "lon": 40.1743611
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4450616292,
+    "ad": "Bereket Döner",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "+90 507 840 3791",
+    "konum": {
+      "lat": 37.9249987,
+      "lon": 40.2107358
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4450627790,
+    "ad": "Beyaz Cafe",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "+90 412 223 1121",
+    "konum": {
+      "lat": 37.920464,
+      "lon": 40.2211798
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4450632891,
+    "ad": "Erdem Lahmacun",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "+90 412 235 8284",
+    "konum": {
+      "lat": 37.9288458,
+      "lon": 40.2019197
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4450644990,
+    "ad": "Buket Lahmacun",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "+90 412 224 4304",
+    "konum": {
+      "lat": 37.9221032,
+      "lon": 40.2198167
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4450700989,
+    "ad": "Bağlar Ciğercisi",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.917826,
+      "lon": 40.21073
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4451333687,
+    "ad": "Esma Ocak Aile Çay Bahçesi",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9150369,
+      "lon": 40.2273439
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4523111491,
+    "ad": "Salon 101",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9309479,
+      "lon": 40.1440616
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4523120690,
+    "ad": "Birtat Lahmacun",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9309962,
+      "lon": 40.1439456
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4545105990,
+    "ad": "City Kebap",
+    "tur": "fast_food",
+    "mutfak": "turkish",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9340998,
+      "lon": 40.2032381
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4545131790,
+    "ad": "Erdem Lahmacun",
+    "tur": "fast_food",
+    "mutfak": "turkish",
+    "web_sitesi": "",
+    "telefon": "+90 412 237 11 18",
+    "konum": {
+      "lat": 37.9337908,
+      "lon": 40.2029295
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4560974067,
+    "ad": "BIG CHEFS",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9204542,
+      "lon": 40.2235097
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4578946889,
+    "ad": "Güven Çay Evi",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9207064,
+      "lon": 40.2221268
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4583968389,
+    "ad": "Hamravat Evleri Sosyal Tesisleri",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9167965,
+      "lon": 40.1463345
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4592165892,
+    "ad": "Yüksek kahve",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9202302,
+      "lon": 40.2185782
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4592212090,
+    "ad": "Tıp Fakültesi kantini",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9189906,
+      "lon": 40.2671941
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4600033991,
+    "ad": "Habitat Cafe",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9217413,
+      "lon": 40.2223382
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4696767765,
+    "ad": "Kahve Deposu",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9512417,
+      "lon": 40.1660019
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4891361823,
+    "ad": "Harûnâ",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9124488,
+      "lon": 40.2383103
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4891665023,
+    "ad": "Mustafa'nin Kahvalti Dünyasi",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9125712,
+      "lon": 40.2371382
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4891665423,
+    "ad": "Meshur Kahvaltıcı Kadri",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9128833,
+      "lon": 40.2374406
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 4891953121,
+    "ad": "Saray Kapi",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9152373,
+      "lon": 40.2391348
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 5001149123,
+    "ad": "Bistat Lahmacun",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.8433522,
+      "lon": 40.6644628
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 5001190921,
+    "ad": "Tadım Lahmacun",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9163695,
+      "lon": 40.1274547
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 5054555761,
+    "ad": "Yesilirmak Dinlenme Tesisleri",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "+90 546 521 21 81",
+    "konum": {
+      "lat": 37.6813966,
+      "lon": 40.4515513
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 5054555794,
+    "ad": "Göksu Barajı Dinlenme Tesisi",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.6853826,
+      "lon": 40.4530778
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 5061054421,
+    "ad": "Çiğköfte Evi ve Cafe",
+    "tur": "cafe",
+    "mutfak": "regional;breakfast;ice_cream;crepe;tea;cake;coffee_shop;pancake;turkish",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9199894,
+      "lon": 40.176315
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 5234480721,
+    "ad": "Firuze kahve",
+    "tur": "restaurant",
+    "mutfak": "coffee_shop;breakfast;turkish",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9442818,
+      "lon": 40.1793446
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 5242350825,
+    "ad": "Hevsel Ocakbaşı",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9181414,
+      "lon": 40.2330386
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 5242358622,
+    "ad": "Üniversite Et Lokantası",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.921623,
+      "lon": 40.2668792
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 5256646392,
+    "ad": "sarmaşık ocakbaşı",
+    "tur": "restaurant",
+    "mutfak": "kebab",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.8686478,
+      "lon": 40.2430674
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 5302916123,
+    "ad": "Meşhur Mardin Kebap Evi",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.915174,
+      "lon": 40.2174097
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 5302919921,
+    "ad": "Ciğerci Emin",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9150314,
+      "lon": 40.2347639
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 5303027426,
+    "ad": "Sempati Cafe",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9109057,
+      "lon": 40.2162474
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 5303027629,
+    "ad": "Arkadaş Aile Lokantası",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9059287,
+      "lon": 40.2151051
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 5304564932,
+    "ad": "Şalwarlı Ciğer",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9158988,
+      "lon": 40.2364856
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 5325070822,
+    "ad": "Eyvan Restaurant",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "+90 412 229 5055",
+    "konum": {
+      "lat": 37.9175965,
+      "lon": 40.2219685
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 5325070823,
+    "ad": "Fidan Lahmacun",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9212336,
+      "lon": 40.2187467
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 5325077421,
+    "ad": "Özlem 2000 Sofra Salonu",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "+90 412 235 5224",
+    "konum": {
+      "lat": 37.9245719,
+      "lon": 40.2065809
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 5354088723,
+    "ad": "Pınar Lahmacun",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9067169,
+      "lon": 40.21306
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 5356787223,
+    "ad": "Kahve Diyarı",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9341091,
+      "lon": 40.2024216
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 5356805221,
+    "ad": "Baydöner",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9342288,
+      "lon": 40.2023735
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 5358415923,
+    "ad": "Kantin",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9192462,
+      "lon": 40.2693056
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 5358841525,
+    "ad": "Ciğerci Aslan",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9205859,
+      "lon": 40.218622
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 5358841529,
+    "ad": "Bursa Kebap Evi",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9291687,
+      "lon": 40.1707193
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 5358845322,
+    "ad": "Mado",
+    "tur": "cafe",
+    "mutfak": "coffee_shop",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9287429,
+      "lon": 40.1713887
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 5360588721,
+    "ad": "Vadi Lokantası",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9215002,
+      "lon": 40.2673141
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 5366399528,
+    "ad": "Elit Lahmacun Kebap",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9284767,
+      "lon": 40.1738334
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 5500884722,
+    "ad": "Avşar Kebap Büryan",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9523078,
+      "lon": 40.1708844
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 5501686603,
+    "ad": "Dürümcü",
+    "tur": "fast_food",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9554404,
+      "lon": 40.1777344
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 5615133226,
+    "ad": "Nur Kavurma Et Lokantası",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.8303773,
+      "lon": 40.2828223
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 5701827331,
+    "ad": "Gabo kitchen",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "+90 537 663 90 77",
+    "konum": {
+      "lat": 37.9188715,
+      "lon": 40.2217929
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 6075698289,
+    "ad": "Rojhat Sofra Salonu",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.8366942,
+      "lon": 40.2369939
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 6075698394,
+    "ad": "Hacı Levent",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9073474,
+      "lon": 40.1742794
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 6075750285,
+    "ad": "Amca Bey Kebap Dünyası",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9182489,
+      "lon": 40.1382054
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 6092775585,
+    "ad": "Cadde Cafe",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.8429775,
+      "lon": 40.6673744
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 6367337886,
+    "ad": "Mado",
+    "tur": "cafe",
+    "mutfak": "coffee_shop",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9154602,
+      "lon": 40.226883
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 6533750812,
+    "ad": "Cafe Rojame",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9186509,
+      "lon": 40.2415488
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 6533840210,
+    "ad": "Yadê",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9148486,
+      "lon": 40.2376391
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 6533840211,
+    "ad": "Dara Mezopotamya Mutfağı",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9147191,
+      "lon": 40.2371861
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 6533840212,
+    "ad": "Zinciriye Konağı Kahvaltı & Cafe",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9125053,
+      "lon": 40.2350927
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 6533866085,
+    "ad": "Fırın-ci",
+    "tur": "restaurant",
+    "mutfak": "turkish",
+    "web_sitesi": "https://firin-ci.com/",
+    "telefon": "+90 412 252 02 06",
+    "konum": {
+      "lat": 37.9134824,
+      "lon": 40.2367602
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 6533892188,
+    "ad": "Cemre Döner",
+    "tur": "fast_food",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9181117,
+      "lon": 40.2209168
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 6563277686,
+    "ad": "Firuze Kahve",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.8344102,
+      "lon": 40.6563429
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 6563277687,
+    "ad": "Sadık Künefe",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.8362795,
+      "lon": 40.6354653
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 6795419083,
+    "ad": "Malabadi Canlı Alabalık",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 38.1300327,
+      "lon": 41.2016292
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 6813743387,
+    "ad": "Durak Kanat & Kebap Evi",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9069712,
+      "lon": 40.2144089
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 7157292685,
+    "ad": "Hancı Et Restaurant",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "http://www.hanciet.com/",
+    "telefon": "+90 412 503 0382",
+    "konum": {
+      "lat": 37.9531832,
+      "lon": 40.1670898
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 7195993125,
+    "ad": "Umut Ciğercisi",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.918649,
+      "lon": 40.2296636
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 8244903847,
+    "ad": "Happy Lounge",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9536124,
+      "lon": 40.1664981
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 8244903880,
+    "ad": "Asmina Garden",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9541925,
+      "lon": 40.1668905
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 9050109005,
+    "ad": "KADAYIFÇI HACI SEYİD TEKEL - PASTA & KÜNEFE",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "http://www.kadayifcihaciseyid.com/",
+    "telefon": "+90 412 505 17 63",
+    "konum": {
+      "lat": 37.9589393,
+      "lon": 40.162306
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 9050820028,
+    "ad": "Kadayıfçı Hacı Seyid - Künefe & Pasta",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "http://www.kadayifcihaciseyid.com/",
+    "telefon": "+90 412 502 97 05",
+    "konum": {
+      "lat": 37.9142663,
+      "lon": 40.1678141
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 9449886804,
+    "ad": "Sadik Künefe",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9478474,
+      "lon": 40.1781387
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 9449886810,
+    "ad": "Fazıl Usta",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9476744,
+      "lon": 40.1793738
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 9449886811,
+    "ad": "Kadayıfçı Sıtkı usta",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9475049,
+      "lon": 40.1796921
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 9785564340,
+    "ad": "Avia Pizza",
+    "tur": "fast_food",
+    "mutfak": "pizza",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9463157,
+      "lon": 40.1656007
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 9785584446,
+    "ad": "Gazioğlu Pastane Cafe",
+    "tur": "cafe",
+    "mutfak": "regional;pasta;coffee_shop",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9545428,
+      "lon": 40.1691621
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 9785588875,
+    "ad": "Künefeci Salih Usta",
+    "tur": "cafe",
+    "mutfak": "regional;coffee_shop;künefe;katmer",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9572474,
+      "lon": 40.1712117
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 9785601066,
+    "ad": "Petek Cafe Bistro",
+    "tur": "cafe",
+    "mutfak": "coffee_shop;pasta;regional",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9562512,
+      "lon": 40.1704559
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 9802983912,
+    "ad": "Hevsel kıraathanesi",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9129988,
+      "lon": 40.1783741
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 10116416617,
+    "ad": "Tea place in nature",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9113542,
+      "lon": 40.2466374
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 10701167044,
+    "ad": "Mado",
+    "tur": "cafe",
+    "mutfak": "coffee_shop",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9102031,
+      "lon": 40.2422137
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 10701695966,
+    "ad": "Ciğerci İbo Şeyhmus Alto",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9101192,
+      "lon": 40.2414469
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 10701695967,
+    "ad": "Gönül Kahvesi",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.910163,
+      "lon": 40.2410895
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 10718278529,
+    "ad": "Star & Rose Cafe",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9343755,
+      "lon": 40.1345969
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 10720415524,
+    "ad": "Burger King",
+    "tur": "fast_food",
+    "mutfak": "burger",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9405403,
+      "lon": 40.1298295
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 10720624007,
+    "ad": "Artukbey Kahve",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9381282,
+      "lon": 40.1379317
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 10720685352,
+    "ad": "Kavurmacım",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.937802,
+      "lon": 40.1390683
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 10720715997,
+    "ad": "Hatıra Kahvesi",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9408668,
+      "lon": 40.1315256
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 10722718593,
+    "ad": "Şelale Cafe",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9335708,
+      "lon": 40.1369271
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 10722718597,
+    "ad": "Pasaport Pizza",
+    "tur": "restaurant",
+    "mutfak": "pizza",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9338995,
+      "lon": 40.1377401
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 10722718805,
+    "ad": "Big İstanbul Cafe",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9353517,
+      "lon": 40.13773
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 10723346721,
+    "ad": "Picassa Kahve Diyari",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9304632,
+      "lon": 40.1421554
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 10725013392,
+    "ad": "Şah Sofra Salonu",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9351719,
+      "lon": 40.1437809
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 10725013396,
+    "ad": "Bervan Kavurma",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9347456,
+      "lon": 40.1435766
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 10734158438,
+    "ad": "Gönül Kahvesi",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9306798,
+      "lon": 40.1521891
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 10734158439,
+    "ad": "City Garden Coffee",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9311223,
+      "lon": 40.1523598
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 10747669574,
+    "ad": "Hasankeyf Lokantası",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9143359,
+      "lon": 40.2313547
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 10747793819,
+    "ad": "London Cafe",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9103793,
+      "lon": 40.2381307
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 10747793830,
+    "ad": "Coffeemania Next",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9103572,
+      "lon": 40.238359
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 10749999672,
+    "ad": "Domino's",
+    "tur": "fast_food",
+    "mutfak": "pizza",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9241207,
+      "lon": 40.1495947
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 11092940505,
+    "ad": "Kadayıfçı Sıtkı Usta",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.8720171,
+      "lon": 40.2014735
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 11093488505,
+    "ad": "Starbucks",
+    "tur": "cafe",
+    "mutfak": "coffee_shop",
+    "web_sitesi": "https://www.starbucks.co.uk/store-locator/23809-233069/ceylan-karavil-park-avm",
+    "telefon": "",
+    "konum": {
+      "lat": 37.928159,
+      "lon": 40.1712476
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 11093498806,
+    "ad": "01 Adana Kebap",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9244787,
+      "lon": 40.1345452
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 11093601605,
+    "ad": "Hacıbaba Pastanesi",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9248548,
+      "lon": 40.1352792
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 11111471816,
+    "ad": "Ciğerci Xale Meheme",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9150257,
+      "lon": 40.2356294
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 11342984940,
+    "ad": "Hastane Kantini",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.985121,
+      "lon": 40.1344149
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 11710498569,
+    "ad": "Köy Kavurma Çorba Yeri",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "+90 542 724 6121",
+    "konum": {
+      "lat": 37.8052465,
+      "lon": 40.365895
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 11716558367,
+    "ad": "Dağkapı Ciğercisi",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9159794,
+      "lon": 40.2361141
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 11854265669,
+    "ad": "Malabadi Cafe",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 38.1524762,
+      "lon": 41.2034003
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 11960856400,
+    "ad": "Anne Eli",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9458029,
+      "lon": 40.2093748
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 12162119702,
+    "ad": "Kahve Dünyası",
+    "tur": "cafe",
+    "mutfak": "coffee_shop",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9288666,
+      "lon": 40.1709903
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 12174576502,
+    "ad": "Ma Bella Cafe",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9133007,
+      "lon": 40.2359982
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 12175155501,
+    "ad": "Xançepek Ocakbaşı",
+    "tur": "restaurant",
+    "mutfak": "local;turkish",
+    "web_sitesi": "",
+    "telefon": "+90 539 229 79 01",
+    "konum": {
+      "lat": 37.911776,
+      "lon": 40.2371862
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 12289674501,
+    "ad": "Starbucks",
+    "tur": "cafe",
+    "mutfak": "coffee_shop",
+    "web_sitesi": "https://www.starbucks.co.uk/store-locator/29972-256226/ninova-park-avm",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9350024,
+      "lon": 40.2026165
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 12358899701,
+    "ad": "Bağlar Halk Lokantası",
+    "tur": "restaurant",
+    "mutfak": "local",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.92367,
+      "lon": 40.2100246
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 12358899901,
+    "ad": "Sanat Sokağı Halk Lokantası",
+    "tur": "fast_food",
+    "mutfak": "local",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9207199,
+      "lon": 40.2211361
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 12586987401,
+    "ad": "Halk Lokantası",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9203162,
+      "lon": 40.2206894
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 12590066201,
+    "ad": "Meşhur Dönerium®",
+    "tur": "fast_food",
+    "mutfak": "turkish",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9521561,
+      "lon": 40.1704765
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 12620016601,
+    "ad": "Buket Lahmacun",
+    "tur": "restaurant",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "+90 412 257 2018",
+    "konum": {
+      "lat": 37.9446068,
+      "lon": 40.1831055
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 12723086701,
+    "ad": "Çınaraltı Ocakbaşı",
+    "tur": "restaurant",
+    "mutfak": "kebab",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9174278,
+      "lon": 40.2339102
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
+  },
+  {
+    "id": 12860323664,
+    "ad": "İskender paşa konağı",
+    "tur": "cafe",
+    "mutfak": "Belirtilmedi",
+    "web_sitesi": "",
+    "telefon": "",
+    "konum": {
+      "lat": 37.9127766,
+      "lon": 40.2329074
+    },
+    "guncelleme": "2026-12-23 12:47",
+    "menu": []
   }
 ]
